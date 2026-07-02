@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Food Ordering System</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1><span class="emoji">🍽️</span> Online Food Ordering</h1>
+    </header>
+
+    <div class="container">
+
+        <h2>📋 Food Menu</h2>
+
+        <div class="menu">
+
+            <div class="card">
+                <div class="item-header">
+                    <span class="food-icon">🍔</span>
+                    <input type="checkbox" id="burger" />
+                    <label for="burger">Burger</label>
+                </div>
+                <span class="price-tag">₹120</span>
+                <div class="qty-row">
+                    <span>Qty:</span>
+                    <input type="number" id="burgerQty" min="1" value="1" />
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="item-header">
+                    <span class="food-icon">🍕</span>
+                    <input type="checkbox" id="pizza" />
+                    <label for="pizza">Pizza</label>
+                </div>
+                <span class="price-tag">₹250</span>
+                <div class="qty-row">
+                    <span>Qty:</span>
+                    <input type="number" id="pizzaQty" min="1" value="1" />
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="item-header">
+                    <span class="food-icon">🥪</span>
+                    <input type="checkbox" id="sandwich" />
+                    <label for="sandwich">Sandwich</label>
+                </div>
+                <span class="price-tag">₹90</span>
+                <div class="qty-row">
+                    <span>Qty:</span>
+                    <input type="number" id="sandwichQty" min="1" value="1" />
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="item-header">
+                    <span class="food-icon">🍟</span>
+                    <input type="checkbox" id="fries" />
+                    <label for="fries">Fries</label>
+                </div>
+                <span class="price-tag">₹80</span>
+                <div class="qty-row">
+                    <span>Qty:</span>
+                    <input type="number" id="friesQty" min="1" value="1" />
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="item-header">
+                    <span class="food-icon">🧃</span>
+                    <input type="checkbox" id="juice" />
+                    <label for="juice">Juice</label>
+                </div>
+                <span class="price-tag">₹60</span>
+                <div class="qty-row">
+                    <span>Qty:</span>
+                    <input type="number" id="juiceQty" min="1" value="1" />
+                </div>
+            </div>
+
+        </div>
+
+        <h2>👤 Customer Details</h2>
+
+        <input type="text" id="name" placeholder="Enter your full name" />
+        <input type="text" id="mobile" placeholder="Enter mobile number" />
+        <textarea id="address" placeholder="Enter delivery address"></textarea>
+
+        <button onclick="calculateBill()">🛒 Place Order</button>
+
+        <div id="summary"></div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
